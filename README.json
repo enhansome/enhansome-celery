@@ -15,11 +15,11 @@
             "id": 184460,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T16:12:07Z",
+            "last_commit": "2026-11-29T15:44:43Z",
             "open_issues": 776,
             "owner": "celery",
             "repo": "celery",
-            "stars": 29281,
+            "stars": 29286,
             "topics": [
               "amqp",
               "python",
@@ -148,7 +148,7 @@
             "open_issues": 1,
             "owner": "codingjoe",
             "repo": "django-health-check",
-            "stars": 1428,
+            "stars": 1429,
             "topics": [
               "container",
               "django",
@@ -405,10 +405,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-11-28T14:24:16Z",
-            "open_issues": 287,
+            "open_issues": 288,
             "owner": "rq",
             "repo": "rq",
-            "stars": 10713,
+            "stars": 10712,
             "topics": [
               "async",
               "background-jobs",
@@ -746,7 +746,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:17:14.089Z",
+    "last_updated": "2026-11-29T16:24:30.450Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome things related to Celery (distributed task queue)",
